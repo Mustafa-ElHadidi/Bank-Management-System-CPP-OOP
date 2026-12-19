@@ -1,0 +1,32 @@
+
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+*.vsidx
+*.ipch
+ipch/
+CopilotIndices/
+*.db
+ 
+# ===== Build output =====
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.recipe
+*.tlog/
+*.log
+*.sarif
+*.nativecodeanalysis.*
+CodeAnalysisResultManifest.txt
+*.FileListAbsolute.txt
+ 
+# ===== Stray file created by "pause" =====
+0
+ 
